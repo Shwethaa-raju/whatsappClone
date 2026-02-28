@@ -1,0 +1,25 @@
+# Node / Express
+server/node_modules/
+server/.env
+server/dist/
+
+# React
+client/node_modules/
+client/build/
+client/.env
+client/dist/
+
+# Global logs
+*.log
+
+# OS files
+.DS_Store
+
+# IDE/editor junk
+.vscode/
+.idea/
+
+node_modules/
+.env
+.env
+.env
